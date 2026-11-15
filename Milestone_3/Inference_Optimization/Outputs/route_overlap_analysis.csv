@@ -1,3 +1,0 @@
-route_a,route_b,stops_route_a,stops_route_b,common_stops,jaccard_overlap_percentage,route_a_containment_percentage,route_b_containment_percentage,similarity_category
-KDMT_5507,KDMT_5508,27,27,27,100.0,100.0,100.0,High Similarity
-KDMT_5684,KDMT_5685,22,22,20,83.33,90.91,90.91,High Similarity
