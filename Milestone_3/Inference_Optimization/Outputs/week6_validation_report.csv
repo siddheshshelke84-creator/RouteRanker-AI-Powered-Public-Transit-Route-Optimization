@@ -1,0 +1,25 @@
+file_name,expected_rows,actual_rows,status,details
+classification_inference_results.csv,223,223,PASS,Row count verified
+classification_matching_results.csv,223,223,PASS,Row count verified
+kmeans_inference_results.csv,223,223,PASS,Row count verified
+dbscan_inference_results.csv,223,223,PASS,Row count verified
+route_efficiency_analysis.csv,223,223,PASS,Row count verified
+inefficient_route_candidates.csv,51,51,PASS,Row count verified
+route_structure_audit.csv,51,51,PASS,Row count verified
+route_stop_patterns.csv,808,808,PASS,Row count verified
+route_overlap_analysis.csv,2,2,PASS,Row count verified
+all_route_pair_similarities.csv,1275,1275,PASS,Row count verified
+route_merge_validation.csv,2,2,PASS,Row count verified
+trip_sequence_inspection.csv,9,9,PASS,Row count verified
+route_frequency_by_period.csv,157,157,PASS,Row count verified
+route_frequency_summary.csv,51,51,PASS,Row count verified
+route_headway_summary.csv,51,51,PASS,Row count verified
+large_departure_gaps.csv,176,176,PASS,Row count verified
+trip_frequency_recommendations.csv,51,51,PASS,Row count verified
+routes_requiring_frequency_review.csv,31,31,PASS,Row count verified
+route_optimization_impact.csv,51,51,PASS,Row count verified
+optimization_impact_summary.csv,4,4,PASS,Row count verified
+Candidate route count,51,51,PASS,Candidate route count verified
+Route pair count,1275,1275,PASS,Route pair count verified
+Frequency recommendation count,51,51,PASS,Frequency recommendation count verified
+Optimization impact consistency,Consistent totals,808 -> 822,PASS,Impact calculations consistent

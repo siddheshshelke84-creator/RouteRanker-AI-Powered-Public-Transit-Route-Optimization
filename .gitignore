@@ -218,3 +218,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large GTFS files
+Data/mumbai/stop_times.txt
+Data/mumbai/stop_times_features.csv
+Data/mumbai/cleaned/stop_times.txt
+
+# Large GTFS files in Milestone 1
+Milestone_1/Data/stop_times.txt
+Milestone_1/Data/stop_times_features.csv
+Milestone_1/Data/cleaned/stop_times.txt

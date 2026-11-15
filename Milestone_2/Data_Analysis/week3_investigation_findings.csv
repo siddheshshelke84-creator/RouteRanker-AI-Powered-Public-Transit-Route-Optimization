@@ -1,0 +1,6 @@
+city,finding_type,entity,verified_finding,status
+Delhi,Route overlap,1646 vs 962,Both routes share 102 stops and the inspected trip patterns match.,Needs further direction and service verification
+Mumbai,Route overlap,TMT_126_0 vs TMT_126_1,52 shared stops; reverse ordered stop patterns; UP/DOWN descriptions.,Likely opposite-direction services
+Mumbai,Route overlap,BEST_1912 vs BEST_3828,"26 shared stops, same ordered pattern, 413 and 149 trips, 54 common distinct departure times.",Potential duplicate or service variant; unresolved
+Hyderabad,Time anomaly,Route 300,Trip 41738902 has 87 stops and ends at 311:57:58; consecutive-stop gaps become several hours.,Anomaly verified; root cause unresolved
+Hyderabad,Time anomaly,Route 17H/219,16 of 18 trips have maximum departure hour >= 24; 14 have maximum hour >= 48.,Anomaly verified; root cause unresolved

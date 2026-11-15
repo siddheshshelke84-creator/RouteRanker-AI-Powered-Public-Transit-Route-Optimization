@@ -1,0 +1,177 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,departure_time,departure_seconds,headway_minutes
+BEST_1855,"1,2,3,4,5,6,7",best_trip_1855_2100,Zunka Bhakar Kendra (Malvani),0,21:00:00,75600,64.0
+BEST_3690,"1,2,3,4,5,6,7",best_trip_3690_1151,Navy Nagar (Colaba),1,11:51:00,42660,67.0
+BEST_3690,"1,2,3,4,5,6,7",best_trip_3690_1301,Navy Nagar (Colaba),1,13:01:00,46860,70.0
+BEST_3690,"1,2,3,4,5,6,7",best_trip_3690_1411,Navy Nagar (Colaba),1,14:11:00,51060,70.0
+BEST_3690,"1,2,3,4,5,6,7",best_trip_3690_1521,Navy Nagar (Colaba),1,15:21:00,55260,70.0
+BEST_3690,"1,2,3,4,5,6,7",best_trip_3690_1631,Navy Nagar (Colaba),1,16:31:00,59460,70.0
+BEST_3997,"1,2,3,4,5,6,7",best_trip_3997_1033,Lal Bahadur Shastri College,0,10:33:00,37980,80.0
+BEST_3997,"1,2,3,4,5,6,7",best_trip_3997_1415,Lal Bahadur Shastri College,0,14:15:00,51300,118.0
+BEST_3997,"1,2,3,4,5,6,7",best_trip_3997_2055,Lal Bahadur Shastri College,0,20:55:00,75300,88.0
+BEST_4057,"1,2,3,4,5,6,7",best_trip_4057_1233,Santacruz Depot,0,12:33:00,45180,673.0
+BEST_4057,"1,2,3,4,5,6,7",best_trip_4057_1632,Santacruz Depot,0,16:32:00,59520,77.0
+BEST_4057,"1,2,3,4,5,6,7",best_trip_4057_2146,Santacruz Depot,0,21:46:00,78360,314.0
+BEST_4107,"1,2,3,4,5,6,7",best_trip_4107_2024,Backbay Depot,1,20:24:00,73440,514.0
+BEST_4107,"1,2,3,4,5,6,7",best_trip_4107_2317,Backbay Depot,1,23:17:00,83820,173.0
+BEST_4108,"1,2,3,4,5,6,7",best_trip_4108_1419,Colaba Bus Station,0,14:19:00,51540,391.0
+BEST_4115,"1,2,3,4,5,6,7",best_trip_4115_0345,Anik Depot,1,03:45:00,13500,90.0
+BEST_4115,"1,2,3,4,5,6,7",best_trip_4115_1428,Anik Depot,1,14:28:00,52080,463.0
+BEST_4115,"1,2,3,4,5,6,7",best_trip_4115_2035,Anik Depot,1,20:35:00,74100,337.0
+BEST_4115,"1,2,3,4,5,6,7",best_trip_4115_2258,Anik Depot,1,22:58:00,82680,103.0
+BEST_4147,"1,2,3,4,5,6,7",best_trip_4147_0652,Kurla Depot,0,06:52:00,24720,93.0
+BEST_4147,"1,2,3,4,5,6,7",best_trip_4147_1308,Kurla Depot,0,13:08:00,47280,349.0
+BEST_4154,"1,2,3,4,5,6,7",best_trip_4154_0617,Sankalp Society,0,06:17:00,22620,71.0
+BEST_4231,"1,2,3,4,5,6,7",best_trip_4231_1155,Malvani Depot; Gaikwad Nagar,1,11:55:00,42900,60.0
+BEST_4243,"1,2,3,4,5,6,7",best_trip_4243_1555,Mantralaya,1,15:55:00,57300,475.0
+BEST_4243,"1,2,3,4,5,6,7",best_trip_4243_1655,Mantralaya,1,16:55:00,60900,60.0
+BEST_4243,"1,2,3,4,5,6,7",best_trip_4243_1935,Mantralaya,1,19:35:00,70500,125.0
+BEST_4243,"1,2,3,4,5,6,7",best_trip_4243_2035,Mantralaya,1,20:35:00,74100,60.0
+BEST_4397,"1,2,3,4,5,6,7",best_trip_4397_1410,Prabodhankar Thackeray Nagar Bus Station (Charkop),0,14:10:00,51000,60.0
+BEST_4397,"1,2,3,4,5,6,7",best_trip_4397_1545,Prabodhankar Thackeray Nagar Bus Station (Charkop),0,15:45:00,56700,95.0
+BEST_4397,"1,2,3,4,5,6,7",best_trip_4397_1720,Prabodhankar Thackeray Nagar Bus Station (Charkop),0,17:20:00,62400,64.0
+BEST_4502,"1,2,3,4,5,6,7",best_trip_4502_0720,Vesava-Yari Road Bus Station,0,07:20:00,26400,60.0
+BEST_4502,"1,2,3,4,5,6,7",best_trip_4502_0820,Vesava-Yari Road Bus Station,0,08:20:00,30000,60.0
+BEST_4506,"1,2,3,4,5,6,7",best_trip_4506_2002,Ahilyabai Holkar Chowk (Churchgate),0,20:02:00,72120,732.0
+BEST_4529,"1,2,3,4,5,6,7",best_trip_4529_0954,Ayyapa Mandir (Goregaon),0,09:54:00,35640,68.0
+BEST_4529,"1,2,3,4,5,6,7",best_trip_4529_1528,Ayyapa Mandir (Goregaon),0,15:28:00,55680,228.0
+BEST_4529,"1,2,3,4,5,6,7",best_trip_4529_1840,Ayyapa Mandir (Goregaon),0,18:40:00,67200,75.0
+BEST_4533,"1,2,3,4,5,6,7",best_trip_4533_1414,Comrade P.K.Kurne Chowk (Worli ),0,14:14:00,51240,99.0
+BEST_4533,"1,2,3,4,5,6,7",best_trip_4533_1623,Comrade P.K.Kurne Chowk (Worli ),0,16:23:00,58980,79.0
+BEST_4551,"1,2,3,4,5,6,7",best_trip_4551_1512,Ramesh Nagar (Andheri-W),0,15:12:00,54720,108.0
+KDMT_5441,"1,2,3,4,5,6,7",kdmt_trip_3913114,Mohana Colony (H.N.),0,01:58:00,7080,80.0
+KDMT_5441,"1,2,3,4,5,6,7",kdmt_trip_3913116,Mohana Colony (H.N.),0,03:18:00,11880,80.0
+KDMT_5507,"1,2,3,4,5,6,7",kdmt_trip_3914175,Casa Rio Gate No.2,0,01:31:00,5460,80.0
+KDMT_5508,"1,2,3,4,5,6,7",kdmt_trip_3914176,Baji Prabhu Chowk (Dombivli),0,02:21:00,8460,70.0
+KDMT_5514,"1,2,3,4,5,6,7",kdmt_trip_3914419,Kalyan,0,03:25:00,12300,156.0
+TMT_115_1,"1,2,3,4,5,6,7",tmt_115_1_7,Mulund Station West,0,11:15:00,40500,70.0
+TMT_115_1,"1,2,3,4,5,6,7",tmt_115_1_13,Mulund Station West,0,16:20:00,58800,140.0
+TMT_115_1,"1,2,3,4,5,6,7",tmt_115_1_19,Mulund Station West,0,20:20:00,73200,70.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_2,Diva Railway Station East,0,09:25:00,33900,60.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_3,Diva Railway Station East,0,10:45:00,38700,80.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_4,Diva Railway Station East,0,11:45:00,42300,60.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_5,Diva Railway Station East,0,17:35:00,63300,350.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_6,Diva Railway Station East,0,18:35:00,66900,60.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_7,Diva Railway Station East,0,20:00:00,72000,85.0
+TMT_140_0,"1,2,3,4,5,6,7",tmt_140_0_8,Diva Railway Station East,0,21:00:00,75600,60.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_2,Bhim Nagar,0,07:00:00,25200,60.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_3,Bhim Nagar,0,08:00:00,28800,60.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_4,Bhim Nagar,0,09:00:00,32400,60.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_5,Bhim Nagar,0,10:30:00,37800,90.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_6,Bhim Nagar,0,11:30:00,41400,60.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_7,Bhim Nagar,0,16:00:00,57600,270.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_8,Bhim Nagar,0,17:30:00,63000,90.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_9,Bhim Nagar,0,18:40:00,67200,70.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_10,Bhim Nagar,0,19:50:00,71400,70.0
+TMT_14_0,"1,2,3,4,5,6,7",tmt_14_0_11,Bhim Nagar,0,21:00:00,75600,70.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_2,Neelkanth Green Society,0,09:00:00,32400,80.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_3,Neelkanth Green Society,0,10:25:00,37500,85.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_4,Neelkanth Green Society,0,12:25:00,44700,120.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_5,Neelkanth Green Society,0,16:20:00,58800,235.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_6,Neelkanth Green Society,0,17:40:00,63600,80.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_7,Neelkanth Green Society,0,19:05:00,68700,85.0
+TMT_156_0,"1,2,3,4,5,6,7",tmt_156_0_8,Neelkanth Green Society,0,21:05:00,75900,120.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_3,Neptune Element,0,08:40:00,31200,60.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_5,Neptune Element,0,11:10:00,40200,105.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_7,Neptune Element,0,13:10:00,47400,65.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_9,Neptune Element,0,15:25:00,55500,80.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_11,Neptune Element,0,17:20:00,62400,60.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_13,Neptune Element,0,19:50:00,71400,100.0
+TMT_212_1,"1,2,3,4,5,6,7",tmt_212_1_15,Neptune Element,0,21:50:00,78600,70.0
+TMT_22_1,"1,2,3,4,5,6,7",tmt_22_1_7,Thane Station Satis (West),1,09:45:00,35100,65.0
+TMT_22_1,"1,2,3,4,5,6,7",tmt_22_1_13,Thane Station Satis (West),1,15:45:00,56700,210.0
+TMT_22_1,"1,2,3,4,5,6,7",tmt_22_1_19,Thane Station Satis (West),1,19:15:00,69300,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_3,Laxmi Park,1,08:00:00,28800,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_4,Laxmi Park,1,09:00:00,32400,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_5,Laxmi Park,1,10:30:00,37800,90.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_6,Laxmi Park,1,11:30:00,41400,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_7,Laxmi Park,1,15:30:00,55800,240.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_8,Laxmi Park,1,16:30:00,59400,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_9,Laxmi Park,1,17:30:00,63000,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_10,Laxmi Park,1,18:30:00,66600,60.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_11,Laxmi Park,1,20:00:00,72000,90.0
+TMT_37_0,"1,2,3,4,5,6,7",tmt_37_0_12,Laxmi Park,1,21:00:00,75600,60.0
+TMT_38_1,"1,2,3,4,5,6,7",tmt_38_1_9,Thane Station Satis (West),1,10:30:00,37800,60.0
+TMT_38_1,"1,2,3,4,5,6,7",tmt_38_1_13,Thane Station Satis (West),1,15:30:00,55800,210.0
+TMT_38_1,"1,2,3,4,5,6,7",tmt_38_1_19,Thane Station Satis (West),1,19:00:00,68400,60.0
+TMT_40_0,"1,2,3,4,5,6,7",tmt_40_0_7,Thane Station Satis (West),1,10:50:00,39000,60.0
+TMT_40_0,"1,2,3,4,5,6,7",tmt_40_0_8,Thane Station Satis (West),1,11:50:00,42600,60.0
+TMT_40_0,"1,2,3,4,5,6,7",tmt_40_0_12,Thane Station Satis (West),1,15:00:00,54000,95.0
+TMT_40_0,"1,2,3,4,5,6,7",tmt_40_0_16,Thane Station Satis (West),1,17:32:00,63120,62.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_3,Highland Heavan (Balkum),0,08:05:00,29100,62.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_4,Highland Heavan (Balkum),0,09:05:00,32700,60.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_5,Highland Heavan (Balkum),0,10:45:00,38700,100.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_6,Highland Heavan (Balkum),0,11:50:00,42600,65.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_7,Highland Heavan (Balkum),0,15:40:00,56400,230.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_8,Highland Heavan (Balkum),0,16:40:00,60000,60.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_9,Highland Heavan (Balkum),0,17:45:00,63900,65.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_10,Highland Heavan (Balkum),0,18:55:00,68100,70.0
+TMT_45_1,"1,2,3,4,5,6,7",tmt_45_1_11,Highland Heavan (Balkum),0,20:30:00,73800,95.0
+TMT_50_0,"1,2,3,4,5,6,7",tmt_50_0_2,Manpada,0,08:00:00,28800,60.0
+TMT_50_0,"1,2,3,4,5,6,7",tmt_50_0_3,Manpada,0,09:00:00,32400,60.0
+TMT_50_0,"1,2,3,4,5,6,7",tmt_50_0_5,Manpada,0,18:45:00,67500,545.0
+TMT_50_0,"1,2,3,4,5,6,7",tmt_50_0_6,Manpada,0,19:55:00,71700,70.0
+TMT_50_0,"1,2,3,4,5,6,7",tmt_50_0_7,Manpada,0,21:50:00,78600,115.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_2,Thane Station Satis (West),1,07:30:00,27000,60.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_3,Thane Station Satis (West),1,08:30:00,30600,60.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_4,Thane Station Satis (West),1,10:10:00,36600,100.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_5,Thane Station Satis (West),1,11:15:00,40500,65.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_6,Thane Station Satis (West),1,12:20:00,44400,65.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_7,Thane Station Satis (West),1,15:40:00,56400,200.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_8,Thane Station Satis (West),1,16:45:00,60300,65.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_9,Thane Station Satis (West),1,17:50:00,64200,65.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_10,Thane Station Satis (West),1,19:25:00,69900,95.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_11,Thane Station Satis (West),1,20:30:00,73800,65.0
+TMT_59_1,"1,2,3,4,5,6,7",tmt_59_1_12,Thane Station Satis (West),1,21:30:00,77400,60.0
+TMT_76_0,"1,2,3,4,5,6,7",tmt_76_0_2,Retibunder Circle,1,09:35:00,34500,105.0
+TMT_76_0,"1,2,3,4,5,6,7",tmt_76_0_3,Retibunder Circle,1,11:55:00,42900,140.0
+TMT_76_0,"1,2,3,4,5,6,7",tmt_76_0_4,Retibunder Circle,1,15:50:00,57000,235.0
+TMT_76_0,"1,2,3,4,5,6,7",tmt_76_0_5,Retibunder Circle,1,17:35:00,63300,105.0
+TMT_76_0,"1,2,3,4,5,6,7",tmt_76_0_6,Retibunder Circle,1,19:55:00,71700,140.0
+TMT_79_1,"1,2,3,4,5,6,7",tmt_79_1_3,Neptune Element,0,08:45:00,31500,70.0
+TMT_79_1,"1,2,3,4,5,6,7",tmt_79_1_5,Neptune Element,0,10:55:00,39300,100.0
+TMT_79_1,"1,2,3,4,5,6,7",tmt_79_1_7,Neptune Element,0,15:45:00,56700,260.0
+TMT_79_1,"1,2,3,4,5,6,7",tmt_79_1_8,Neptune Element,0,17:15:00,62100,90.0
+TMT_79_1,"1,2,3,4,5,6,7",tmt_79_1_9,Neptune Element,0,19:35:00,70500,140.0
+TMT_82_1,"1,2,3,4,5,6,7",tmt_82_1_5,Gholai Nagar,0,10:45:00,38700,60.0
+TMT_82_1,"1,2,3,4,5,6,7",tmt_82_1_7,Gholai Nagar,0,18:45:00,67500,450.0
+TMT_82_1,"1,2,3,4,5,6,7",tmt_82_1_9,Gholai Nagar,0,20:15:00,72900,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_2,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,12:10:00,43800,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_3,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,14:50:00,53400,160.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_4,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,15:50:00,57000,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_5,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,16:50:00,60600,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_6,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,18:00:00,64800,70.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_7,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,19:00:00,68400,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_8,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),0,20:00:00,72000,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_14,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),1,10:10:00,36600,70.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_16,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),1,11:40:00,42000,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_17,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),1,15:20:00,55200,220.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_18,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),1,16:20:00,58800,60.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_19,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),1,18:30:00,66600,130.0
+TMT_84_0,"1,2,3,4,5,6,7",tmt_84_0_20,Chattrapati Shivaji Maharaj Chowk (Bhiwandi),1,19:30:00,70200,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_13,Bharat Gears,0,09:50:00,35400,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_14,Bharat Gears,0,12:00:00,43200,130.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_17,Bharat Gears,0,16:40:00,60000,220.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_18,Bharat Gears,0,17:40:00,63600,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_19,Bharat Gears,0,19:50:00,71400,130.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_20,Bharat Gears,0,20:50:00,75000,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_2,Bharat Gears,1,10:20:00,37200,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_3,Bharat Gears,1,11:30:00,41400,70.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_4,Bharat Gears,1,13:30:00,48600,120.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_5,Bharat Gears,1,16:10:00,58200,160.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_6,Bharat Gears,1,17:10:00,61800,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_7,Bharat Gears,1,18:10:00,65400,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_8,Bharat Gears,1,19:20:00,69600,70.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_9,Bharat Gears,1,20:20:00,73200,60.0
+TMT_84_1,"1,2,3,4,5,6,7",tmt_84_1_10,Bharat Gears,1,21:20:00,76800,60.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_2,Thane Station Satis (West),1,06:05:00,21900,60.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_5,Thane Station Satis (West),1,08:30:00,30600,90.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_7,Thane Station Satis (West),1,10:30:00,37800,65.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_8,Thane Station Satis (West),1,12:05:00,43500,95.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_9,Thane Station Satis (West),1,13:05:00,47100,60.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_10,Thane Station Satis (West),1,14:05:00,50700,60.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_11,Thane Station Satis (West),1,15:05:00,54300,60.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_12,Thane Station Satis (West),1,16:30:00,59400,85.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_14,Thane Station Satis (West),1,18:30:00,66600,75.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_15,Thane Station Satis (West),1,19:30:00,70200,60.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_16,Thane Station Satis (West),1,21:30:00,77400,120.0
+TMT_87_0,"1,2,3,4,5,6,7",tmt_87_0_17,Thane Station Satis (West),1,23:00:00,82800,90.0

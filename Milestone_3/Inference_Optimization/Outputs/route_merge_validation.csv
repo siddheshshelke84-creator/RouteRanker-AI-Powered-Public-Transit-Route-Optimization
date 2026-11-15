@@ -1,0 +1,3 @@
+route_a,route_b,jaccard_overlap_percentage,route_a_agency,route_b_agency,same_agency,route_a_scheduled_trips,route_b_scheduled_trips,route_a_unique_patterns,route_b_unique_patterns,exact_pattern_matches,reverse_pattern_matches,common_service_ids,route_a_directions,route_b_directions,common_directions,route_a_active_hours,route_b_active_hours,common_departure_hours,merge_review_status
+KDMT_5507,KDMT_5508,100.0,KDMT,KDMT,True,3,4,1,1,0,1,1,0,0,1,3,4,3,Manual Review Required
+KDMT_5684,KDMT_5685,83.33,KDMT,KDMT,True,1,1,1,1,0,0,1,0,0,1,2,1,0,Manual Review Required
