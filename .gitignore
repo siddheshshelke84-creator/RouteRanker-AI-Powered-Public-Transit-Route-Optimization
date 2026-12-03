@@ -228,3 +228,10 @@ Data/mumbai/cleaned/stop_times.txt
 Milestone_1/Data/stop_times.txt
 Milestone_1/Data/stop_times_features.csv
 Milestone_1/Data/cleaned/stop_times.txt
+
+# RouteRanker local and testing data
+Data/mumbai_test/
+Data/route_ranker_users.db
+Data/mumbai/stop_times_features.csv
+Data/mumbai/stop_times.txt.gz
+Data/mumbai/cleaned/
