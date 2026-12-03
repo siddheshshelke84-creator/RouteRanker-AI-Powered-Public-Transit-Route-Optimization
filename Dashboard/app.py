@@ -522,7 +522,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 OUTPUT_DIR = (
     BASE_DIR
-    / "Model_Development"
+    / "Milestone_3"
     / "Inference_Optimization"
     / "Outputs"
 )
@@ -581,8 +581,11 @@ def load_mumbai_gtfs_for_eda():
         usecols=["stop_id", "stop_name", "stop_lat", "stop_lon"],
         dtype={"stop_id": str}
     )
+    stop_times_path = MUMBAI_DIR / "stop_times.txt.gz"
+    if not stop_times_path.exists():
+        stop_times_path = MUMBAI_DIR / "stop_times.txt"
     stop_times = pd.read_csv(
-        MUMBAI_DIR / "stop_times.txt",
+        stop_times_path,
         usecols=["trip_id", "stop_id", "stop_sequence", "arrival_time", "departure_time"],
         dtype={"trip_id": str, "stop_id": str}
     )
@@ -1042,8 +1045,11 @@ elif page == "Route Density & EDA":
             usecols=["stop_id", "stop_name", "stop_lat", "stop_lon"],
             dtype={"stop_id": str}
         )
+        stop_times_path = MUMBAI_DIR / "stop_times.txt.gz"
+        if not stop_times_path.exists():
+            stop_times_path = MUMBAI_DIR / "stop_times.txt"
         stop_times = pd.read_csv(
-            MUMBAI_DIR / "stop_times.txt",
+            stop_times_path,
             usecols=["trip_id", "stop_id", "stop_sequence", "arrival_time", "departure_time"],
             dtype={"trip_id": str, "stop_id": str}
         )

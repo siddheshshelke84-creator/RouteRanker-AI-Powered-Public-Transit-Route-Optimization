@@ -235,3 +235,5 @@ Data/route_ranker_users.db
 Data/mumbai/stop_times_features.csv
 Data/mumbai/stop_times.txt.gz
 Data/mumbai/cleaned/
+
+Data/mumbai/stop_times.txt
