@@ -425,32 +425,6 @@ def show_auth_page():
                     else:
                         st.error("Invalid email or password.")
 
-            with st.expander("💡 Quick Demo Credentials"):
-                st.write("**Admin:** `admin@routeranker.com` | `admin1234`")
-                st.write("**Passenger (Siddhu):** `siddhushelke45@gmail.com`")
-                col_d1, col_d2 = st.columns(2)
-                if col_d1.button("Quick Admin Sign In", use_container_width=True):
-                    user = authenticate_user("admin@routeranker.com", "admin1234")
-                    if user:
-                        token = create_user_session(user["id"])
-                        if token:
-                            st.query_params["session"] = token
-                        st.session_state["authenticated"] = True
-                        st.session_state["user"] = user
-                        st.rerun()
-                if col_d2.button("Quick Passenger Sign In", use_container_width=True):
-                    with get_auth_connection() as conn:
-                        p_row = conn.execute("SELECT id, username, email, role FROM users WHERE role='Passenger' LIMIT 1").fetchone()
-                    if p_row:
-                        user = {"id": p_row[0], "username": p_row[1], "email": p_row[2], "role": p_row[3]}
-                        token = create_user_session(user["id"])
-                        if token:
-                            st.query_params["session"] = token
-                        st.session_state["authenticated"] = True
-                        st.session_state["user"] = user
-                        st.rerun()
-                    else:
-                        st.info("Please create a passenger account using the 'Create Account' tab.")
 
         with tab_signup:
             st.subheader("Create Your Account")
